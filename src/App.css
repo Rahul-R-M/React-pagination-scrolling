@@ -36,3 +36,6 @@
     transform: rotate(360deg);
   }
 }
+.w-fit{
+  width: fit-content;
+}
