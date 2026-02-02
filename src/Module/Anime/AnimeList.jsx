@@ -52,7 +52,7 @@ const AnimeList = () => {
             <FilterSection />
             <div className="animelist pt-3 row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 {
-                    animeList?.map((anime) =>
+                    loader ? <p className="text-center">Loading...</p> : animeList?.map((anime) =>
                         <div className="col" key={anime?.mal_id}>
                             <div className="card mb-3" style={{ maxWidth: "540px" }}>
                                 <div className="row g-0">
